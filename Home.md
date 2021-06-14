@@ -4,4 +4,4 @@ Bitte fühlt euch frei, beliebige Seiten anzulegen und zu verlinken, gerne auch 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kitten_in_Rizal_Park%2C_Manila.jpg/1024px-Kitten_in_Rizal_Park%2C_Manila.jpg)
 
-Kenny Louie from Vancouver, Canada - Chin up
+CC BY 2.0: Kenny Louie from Vancouver, Canada - Chin up
